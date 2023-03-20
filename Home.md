@@ -1,7 +1,4 @@
-TypeScript Documentation: [Decorators stage 2 proposal](https://www.typescriptlang.org/docs/handbook/decorators.html).
-
-[Chai Assertions Library](https://www.chaijs.com/guide)
-guide.
+TypeScript Documentation: [Decorators stage 2 proposal](https://www.typescriptlang.org/docs/handbook/decorator).
 
 2021-03-09:
 [The Complete Guide to Immutability in TypeScript](https://levelup.gitconnected.com/the-complete-guide-to-immutability-in-typescript-99154f859fdb).
@@ -13,3 +10,5 @@ Dr. Axel Rauschmayer blog.
 2023-03-16:
 Microsoft Developer Blogs.
 [Announcing TypeScript 5.0. New decorators standard](https://devblogs.microsoft.com/typescript/announcing-typescript-5-0/#decorators).
+
+[Chai Assert API](https://www.chaijs.com/api/assert/).
