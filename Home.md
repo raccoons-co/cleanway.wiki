@@ -10,5 +10,3 @@ Dr. Axel Rauschmayer blog.
 2023-03-16:
 Microsoft Developer Blogs.
 [Announcing TypeScript 5.0. New decorators standard](https://devblogs.microsoft.com/typescript/announcing-typescript-5-0/#decorators).
-
-[Chai Assert API](https://www.chaijs.com/api/assert/).
