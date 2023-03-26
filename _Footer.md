@@ -1,1 +1,0 @@
-© 2023 [Raccoons](https://www.raccoons.co/). Developing a simple way to learn.
